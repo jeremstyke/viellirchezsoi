@@ -4500,7 +4500,7 @@ AUTO_META['fiche-urgence-personne-agee/'] = ('🆘', 'sable')
 g("fiche-urgence-personne-agee/",
   "Fiche d'urgence personne âgée à imprimer (PDF gratuit)",
   "Fiche d'urgence à afficher chez une personne âgée",
-  "Fiche d'urgence gratuite à imprimer pour une personne âgée qui vit chez elle : contacts, médecin, traitements, allergies. À afficher sur le frigo.",
+  "Fiche d'urgence gratuite à imprimer pour une personne âgée qui vit chez elle : contacts, médecin, traitements, allergies. À afficher sur le frigo pour les secours.",
   """
 <p>Quand les secours arrivent chez une personne âgée qui a fait un malaise ou une chute, elle n'est pas toujours en état de répondre. Une fiche d'urgence affichée sur le réfrigérateur leur donne en quelques secondes l'essentiel : qui prévenir, quel médecin, quels médicaments, quelles allergies. Voici une fiche gratuite à imprimer et à remplir.</p>
 <p><a class="btn" href="{R}assets/fiche-urgence-personne-agee.pdf" download>Télécharger la fiche d'urgence (PDF, 1 page)</a></p>
@@ -4770,7 +4770,7 @@ AUTO_META['cadeau-noel-grand-parent-plus-de-80-ans/'] = ('🎄', 'lilas')
 g("cadeau-noel-grand-parent-plus-de-80-ans/",
   "Cadeau de Noël pour grand-parent de plus de 80 ans : idées",
   "Cadeau de Noël pour un grand-père ou une grand-mère de plus de 80 ans",
-  "Quel cadeau de Noël pour un grand-père ou une grand-mère de plus de 80 ans, chez soi ou en EHPAD ? Des idées simples et les erreurs à éviter.",
+  "Quel cadeau de Noël offrir à un grand-père ou une grand-mère de plus de 80 ans, chez soi ou en EHPAD ? Des idées simples, sans mode d'emploi, et les erreurs à éviter.",
   """
 <p><strong>En bref</strong> : après 80 ans, le cadeau de Noël qui touche le plus est rarement un objet. C'est du temps, des souvenirs et de la famille : un album de photos annoté, un livre de souvenirs à remplir ensemble, une visite programmée en janvier. Côté objets, choisissez ce qui s'utilise sans apprendre et ne prend pas de place, surtout en EHPAD. Selon l'Insee, les personnes d'au moins 75 ans représentaient 11,1 % de la population début 2026 : beaucoup de familles se posent la question.</p>
 <p>« Je n'ai besoin de rien, ne dépensez pas d'argent pour moi. » À 85 ou 90 ans, cette phrase est souvent sincère. La maison est pleine, les placards aussi, et un nouvel appareil inquiète plus qu'il ne réjouit. Chez Vieillir chez soi, nous conseillons de se poser une autre question que « qu'est-ce qui lui manque ? » : « qu'est-ce qui lui ferait passer un bon moment cet hiver ? ».</p>
@@ -4905,7 +4905,7 @@ AUTO_META['cadeau-personne-agee-qui-a-tout/'] = ('🎁', 'sable')
 g("cadeau-personne-agee-qui-a-tout/",
   "Cadeau pour personne âgée qui a tout : 12 idées qui servent",
   "Cadeau pour une personne âgée qui a tout : des idées qui ne finissent pas au placard",
-  "Votre parent dit « je n'ai besoin de rien » ? Moments partagés, services à domicile, souvenirs, petits plaisirs qui se consomment : nos idées toute l'année.",
+  "Votre parent répond « je n'ai besoin de rien » ? Moments partagés, services à domicile, souvenirs, petits plaisirs qui se consomment : nos idées pour toute l'année.",
   """
 <p><strong>En bref</strong> : pour une personne âgée qui a déjà tout, le bon cadeau ne prend pas de place. Offrez du temps (une sortie, une visite promise chaque mois), un service qui la soulage (ménage, jardinage, coiffeur à domicile), un souvenir de famille ou un petit plaisir qui se consomme. Nous avons classé 12 idées en 4 familles, avec ce qui convient selon son âge et son autonomie.</p>
 <p>« Surtout, ne m'achetez rien. » Pour un anniversaire, la fête des mères ou des pères, la phrase revient chaque année, et elle est souvent sincère : les placards sont pleins et un objet de plus ressemble à une corvée de rangement. Chez Vieillir chez soi, nous conseillons de prendre la phrase au mot, mais pas au pied de la lettre. Elle ne veut pas d'objet ; elle n'a rien dit contre un bon moment.</p>
