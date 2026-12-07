@@ -1,2 +1,4 @@
 User-agent: *
 Allow: /
+
+Sitemap: https://vieillir-chez-soi.fr/sitemap.xml
